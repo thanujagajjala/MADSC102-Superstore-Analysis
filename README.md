@@ -32,8 +32,7 @@ Created and published an interactive Databricks dashboard containing:
 - Region filter to explore sales across different regions.
 
 ## 4. Dashboard Link
-[Insert your published Databricks dashboard URL here]
-
+[Open Superstore Dashboard](https://dbc-47a27a1a-9459.cloud.databricks.com/dashboardsv3/01f1f11fd9771aa5855e846c2c5d35a2/published?o=7474654569951334)
 ## 5. Project Notebook
 The completed Databricks notebook is available in this repository.
 
