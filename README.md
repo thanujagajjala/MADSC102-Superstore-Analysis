@@ -38,3 +38,14 @@ The completed Databricks notebook is available in this repository.
 
 ## 6. Author
 MADSC102 – MSc Business Analytics and Data Science
+
+## Dataset Source
+The dataset used for this project was downloaded from Kaggle.
+
+- **Dataset Name:** Sample Superstore Dataset
+- **Source:** Kaggle
+- **Contributor:** vivek468
+- **File Used:** Sample - Superstore.csv
+-- **Dataset Link:** [Sample Superstore Dataset on Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
+
+The dataset was used for data ingestion, cleaning, analysis, and dashboard development in Databricks.
